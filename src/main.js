@@ -33,6 +33,7 @@ const API_PRESETS = [
   { id: 'grok', label: 'Grok (xAI)', baseUrl: 'https://api.x.ai/v1', model: 'grok-4' },
   { id: 'openai', label: 'OpenAI', baseUrl: 'https://api.openai.com/v1', model: 'gpt-4.1' },
   { id: 'anthropic', label: 'Anthropic (API key)', format: 'anthropic', baseUrl: 'https://api.anthropic.com', model: 'claude-sonnet-4-5' },
+  { id: 'deftrouter', label: 'Deftrouter', baseUrl: 'https://api.deftrouter.com/v1', model: 'gpt-6.3-astra' },
   { id: 'ollama', label: 'Local model (Ollama, no key)', baseUrl: 'http://localhost:11434/v1', model: '', noKey: true },
   { id: 'custom', label: 'Custom OpenAI-compatible endpoint', baseUrl: 'https://', model: '', askUrl: true },
 ];
